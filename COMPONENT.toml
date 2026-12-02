@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-base"
+kind = "component"
+version = "0.1.0"
+description = "SigmaOS integration component"
