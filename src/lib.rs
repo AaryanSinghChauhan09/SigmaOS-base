@@ -7,6 +7,12 @@
 
 use std::path::PathBuf;
 
+fn home_dir() -> PathBuf {
+    std::env::var_os("HOME")
+        .map(PathBuf::from)
+        .unwrap_or_else(|| PathBuf::from("/tmp"))
+}
+
 /// Base configuration
 #[derive(Debug, Clone)]
 pub struct BaseConfig {
@@ -17,8 +23,8 @@ pub struct BaseConfig {
 impl Default for BaseConfig {
     fn default() -> Self {
         Self {
-            config_path: PathBuf::from("~/.config/libreoffice/4/user"),
-            database_path: PathBuf::from("~/Documents/Databases"),
+            config_path: home_dir().join(".config/libreoffice/4/user"),
+            database_path: home_dir().join("Documents/Databases"),
         }
     }
 }
@@ -52,7 +58,7 @@ mod tests {
         let config = BaseConfig::new();
         assert_eq!(
             config.config_path,
-            PathBuf::from("~/.config/libreoffice/4/user")
+            home_dir().join(".config/libreoffice/4/user")
         );
     }
 }
