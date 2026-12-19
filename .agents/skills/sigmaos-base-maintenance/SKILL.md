@@ -1,6 +1,6 @@
 ---
 name: sigmaos-base-maintenance
-description: Maintain SigmaOS-base (component): SigmaOS integration component
+description: "Maintain SigmaOS-base (component): SigmaOS integration component"
 ---
 
 # SigmaOS-base Maintenance & Parity Skill
