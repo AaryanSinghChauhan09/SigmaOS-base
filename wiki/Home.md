@@ -1,6 +1,6 @@
 # SigmaOS-base
 
-SigmaOS integration component
+SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library.
 
 ## Overview
 
