@@ -4,7 +4,7 @@ SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library.
 
 ## Overview
 
-`SigmaOS-base` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-base` — SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
