@@ -3,3 +3,6 @@ name = "SigmaOS-base"
 kind = "component"
 version = "0.1.0"
 description = "SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library"
+
+[maturity]
+status = "implemented"
