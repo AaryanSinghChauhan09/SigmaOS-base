@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS integration component
+- **Description:** SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-base` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
