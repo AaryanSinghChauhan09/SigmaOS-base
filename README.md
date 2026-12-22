@@ -1,26 +1,35 @@
 # SigmaOS-base
 
-SigmaOS integration component.
+> SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library
 
-## Features
+Base-system integration for SigmaOS: database inventory, component
+launch/status, and version reporting across the fleet's base layer.
 
-- Configuration management
+## Details
+
+- **Kind:** binary + library (`SigmaOS-base` / `SigmaOS_base`)
+- **Language:** Rust
+- **Maturity:** implemented — see `COMPONENT.toml`
+- **License:** GPL-3.0-or-later
 
 ## Build & Test
 
 ```sh
-cargo build
+cargo build --release
 cargo test
 cargo clippy -- -D warnings
 cargo fmt --check
 ```
 
-## License
+## Usage
 
-GPL-3.0-or-later
+```sh
+sigmaos-base <databases|launch|status|version>
+sigmaos-base --help
+```
 
 ## See Also
 
-- [SigmaOS](https://github.com/AaryanSinghChauhan09/SigmaOS) — fleet connector & registry
-- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) — fleet status & agent guide
-- [SigmaOS-ISO](https://github.com/AaryanSinghChauhan09/SigmaOS-ISO) — bootable images + installers
+- [SigmaOS-meta](https://github.com/AaryanSinghChauhan09/SigmaOS-meta) —
+  fleet registry this reports against
+- [SigmaOS-system](https://github.com/AaryanSinghChauhan09/SigmaOS-system)
