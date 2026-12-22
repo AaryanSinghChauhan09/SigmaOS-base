@@ -4,5 +4,9 @@ kind = "component"
 version = "0.1.0"
 description = "SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library"
 
+[contract]
+provides = ["sigmaos-base"]
+depends_on = []
+
 [maturity]
 status = "implemented"

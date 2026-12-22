@@ -6,7 +6,7 @@ SigmaOS integration component
 
 SigmaOS-base is a SigmaOS component. **Kind:** component
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-base`
 
 **Depends on:** (none)
 
