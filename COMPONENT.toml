@@ -2,7 +2,7 @@
 name = "SigmaOS-base"
 kind = "component"
 version = "0.1.0"
-description = "SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library"
+description = "Front-end over the `SigmaOS_base` integration library"
 license = "GPL-3.0-or-later"
 
 [contract]

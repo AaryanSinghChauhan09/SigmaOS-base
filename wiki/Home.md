@@ -1,10 +1,10 @@
 # SigmaOS-base
 
-SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library.
+Front-end over the `SigmaOS_base` integration library.
 
 ## Overview
 
-`SigmaOS-base` — SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library. It follows the fleet-wide
+`SigmaOS-base` — Front-end over the `SigmaOS_base` integration library. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

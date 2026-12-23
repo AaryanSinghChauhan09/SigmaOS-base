@@ -1,6 +1,6 @@
 # SigmaOS-base
 
-> SigmaOS-base CLI — front-end over the `SigmaOS_base` integration library
+> Front-end over the `SigmaOS_base` integration library
 
 Base-system integration for SigmaOS: database inventory, component
 launch/status, and version reporting across the fleet's base layer.
